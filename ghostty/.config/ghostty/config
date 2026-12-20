@@ -1,6 +1,5 @@
 theme = TokyoNight Moon
-font-family = SF Mono
-font-size = 14
+font-size = 16
 background-opacity = 0.9
 background-blur = true
 window-padding-x = 8
